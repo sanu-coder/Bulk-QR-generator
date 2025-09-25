@@ -51,7 +51,7 @@ def qrcode_generator(url):
     filename = url + '.png'    
     print(filename)
     # save the QR code generated
-    QRimg.save('invited-people-codes/' + filename)
+    QRimg.save(filename)
 
     print('QR code generated!')
 
